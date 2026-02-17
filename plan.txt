@@ -1,0 +1,5 @@
+1.- Definir clase padre Figura2D
+ 1.1.- Metodos: calculo area, calculo perimero,
+ 1.2.- Propiedades area, perimetro, base, altura
+2.- Definir clases hijas, circulo, rectangulo, triangulo
+ 2.1.- Sobreescribir metodos de Figura2D
