@@ -18,7 +18,7 @@ public class Circulo extends Figura2D {
     
     @Override
     public void calculaArea(){
-        area = Math.pow(Math.PI,2) * base;
+        area = Math.pow(base,2) * Math.PI;
     }
     
     @Override
